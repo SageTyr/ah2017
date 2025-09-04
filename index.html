@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kia Seltos 2026 - Especificaciones</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .table-container {
+            border: 1px solid #d1d5db; /* gray-300 */
+        }
+
+        .table-title {
+            background-color: #1f2937; /* gray-800 */
+            color: white;
+            padding: 1rem;
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .spec-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .spec-table th, .spec-table td {
+            border: 1px solid #d1d5db; /* gray-300 */
+            padding: 0.75rem;
+            vertical-align: middle;
+            text-align: left; /* Default alignment for all cells */
+        }
+        
+        /* Column Headers */
+        .spec-table thead th {
+            background-color: #e5e7eb; /* gray-200 */
+            font-weight: 600;
+            color: #374151; /* gray-700 */
+        }
+        
+        /* Row Headers (first cell in a body row) */
+        .spec-table tbody th {
+            background-color: #f9fafb; /* gray-50 */
+            width: 35%;
+            font-weight: 500;
+        }
+        
+        /* Utility classes for alignment override */
+        .spec-table .text-center {
+            text-align: center;
+        }
+        
+        .spec-table .check-mark {
+            text-align: center;
+            font-weight: bold;
+            color: #22c55e; /* green-500 */
+        }
+
+        .spec-table tfoot td {
+            background-color: #f9fafb; /* gray-50 */
+            font-size: 0.8rem;
+            color: #64748b;
+            font-style: italic;
+            border-top: 2px solid #d1d5db;
+        }
+
+        /* Cropping container for wheel images */
+        .wheel-crop-container {
+            height: 13rem; /* h-52 */
+            overflow: hidden;
+            position: relative;
+        }
+        .wheel-crop-container img {
+            /* Make image wider than container to crop the right half */
+            width: 131.5%;
+            max-width: none;
+            /* Center the image vertically */
+            position: absolute;
+            top: 15%;
+            /* Set left edge to container's left edge */
+            left: 0;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <div class="container mx-auto p-4 sm:p-6 lg:p-8">
+        
+        <header class="text-center mb-8">
+            <h1 class="text-4xl font-bold text-gray-900">Kia Seltos 2026</h1>
+            <p class="text-lg text-gray-600 mt-2">Especificaciones y Características</p>
+        </header>
+
+        <!-- Section 1: Car Images -->
+        <section id="car-views" class="mb-12">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">Vistas del Vehículo</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://www.kia.com/content/dam/kwcms/mx/es/images/showroom/2024/Seltos-2024/precios-specs/especificaciones-cambio/img_seltos_slide_list2_w.png" alt="Vista Frontal del Kia Seltos" class="w-full h-auto object-cover">
+                    <p class="text-center font-semibold p-4 bg-gray-50">Vista Frontal</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://www.kia.com/content/dam/kwcms/mx/es/images/showroom/2026/seltos/Precios-y-Especificaciones/img_seltos_slide_list1_w.png" alt="Vista Lateral del Kia Seltos" class="w-full h-auto object-cover">
+                    <p class="text-center font-semibold p-4 bg-gray-50">Vista Lateral</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://www.kia.com/content/dam/kwcms/mx/es/images/showroom/2024/Seltos-2024/precios-specs/img_seltos_slide_list3_w.png" alt="Vista Trasera del Kia Seltos" class="w-full h-auto object-cover">
+                    <p class="text-center font-semibold p-4 bg-gray-50">Vista Trasera</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Tech Specs Tables -->
+        <section id="tech-specs" class="mb-12">
+            <h2 class="text-3xl font-bold text-gray-900 mb-8 text-center">Ficha Técnica</h2>
+            
+            <!-- Prices Table -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden mb-8 table-container">
+                <div class="table-title">Precios</div>
+                <div class="overflow-x-auto">
+                    <table class="spec-table">
+                        <thead>
+                            <tr>
+                                <th>Vehículo</th>
+                                <th class="text-center">EX IVT</th>
+                                <th class="text-center">EX PACK IVT</th>
+                                <th class="text-center">SX IVT</th>
+                                <th class="text-center">SXL DCT</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Seltos 2026</th>
+                                <td class="text-center">$469,900</td>
+                                <td class="text-center">$528,900</td>
+                                <td class="text-center">$549,900</td>
+                                <td class="text-center">$585,900</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Technical Specs Table -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden mb-8 table-container">
+                <div class="table-title">Especificaciones técnicas</div>
+                <div class="overflow-x-auto">
+                    <table class="spec-table">
+                        <thead>
+                            <tr>
+                                <th>Característica</th>
+                                <th class="text-center">EX</th>
+                                <th class="text-center">EX PACK</th>
+                                <th class="text-center">SX</th>
+                                <th class="text-center">SXL</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><th>Motor</th><td class="text-center" colspan="3">1.5 L MPI</td><td class="text-center">1.4T-GDI</td></tr>
+                            <tr><th>Tipo</th><td class="text-center" colspan="4">4 cilindros</td></tr>
+                            <tr><th>Potencia (hp@rpm)</th><td class="text-center" colspan="3">113@6,300</td><td class="text-center">138@6,000</td></tr>
+                            <tr><th>Torque (lb/pie@rpm)</th><td class="text-center" colspan="3">106@4,500</td><td class="text-center">179@1,500-3,200</td></tr>
+                            <tr><th>Transmisión</th><td class="text-center" colspan="3">CVT</td><td class="text-center">DCT-7 Velocidades</td></tr>
+                            <tr><th>Tanque de combustible (L)</th><td class="text-center" colspan="4">50</td></tr>
+                            <tr><th>Rendimiento de combustible combinado (km/L)**</th><td class="text-center" colspan="3">19.85</td><td class="text-center">17</td></tr>
+                            <tr><th>Suspensión delantera / trasera</th><td class="text-center" colspan="4">Delantera tipo McPherson/Trasera con barra de torsión (CTBA)</td></tr>
+                            <tr><th>Rines de aluminio de 16"</th><td class="check-mark">●</td><td></td><td></td><td></td></tr>
+                            <tr><th>Rines de aluminio de 17"</th><td></td><td class="check-mark">●</td><td class="check-mark">●</td><td></td></tr>
+                            <tr><th>Rines de aluminio bitono de 17"</th><td></td><td></td><td></td><td class="check-mark">●</td></tr>
+                            <tr><th>Llanta de refacción de tamaño completo de acero</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                        </tbody>
+                         <tfoot>
+                            <tr>
+                                <td colspan="5">**La información sobre rendimiento de combustible combinado se refiere al valor que se obtuvo en condiciones controladas de laboratorio, de acuerdo con la NOM-163-SEMARNAT-ENER-SCFI-Vigente publicada por la SEMARNAT, mismas que pueden no ser reproducibles ni obtenerse en condiciones y hábito de manejo convencional, debido a condiciones climatológicas, combustible, condiciones topográficas y otros factores</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- Exterior Table -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden mb-8 table-container">
+                <div class="table-title">Exterior</div>
+                <div class="overflow-x-auto">
+                    <table class="spec-table">
+                         <thead>
+                            <tr>
+                                <th>Característica</th>
+                                <th class="text-center">EX</th>
+                                <th class="text-center">EX PACK</th>
+                                <th class="text-center">SX</th>
+                                <th class="text-center">SXL</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><th>Alerón trasero con luz de freno integrada LED</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Espejos laterales eléctricos con luces direccionales</th><td class="check-mark">●</td><td></td><td></td><td></td></tr>
+                            <tr><th>Espejos laterales eléctricos con luces direccionales LED y abatibles eléctricamente</th><td></td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Faros de niebla delanteros en halógeno</th><td class="check-mark">●</td><td></td><td></td><td></td></tr>
+                            <tr><th>Faros de niebla delanteros en LED</th><td></td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Faros delanteros en halógeno</th><td class="check-mark">●</td><td></td><td></td><td></td></tr>
+                            <tr><th>Faros delanteros en LED</th><td></td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Luces automáticas</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Luces diurnas en halógeno (DRL)</th><td class="check-mark">●</td><td></td><td></td><td></td></tr>
+                            <tr><th>Luces diurnas en LED (DRL)</th><td></td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Luces traseras en LED</th><td></td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Manijas exteriores en acabado cromado</th><td></td><td></td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Manijas exteriores en color de la carrocería</th><td class="check-mark">●</td><td class="check-mark">●</td><td></td><td></td></tr>
+                            <tr><th>Barras de techo</th><td></td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Techo panorámico de un solo toque con función de seguridad</th><td></td><td></td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Interior Table -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden mb-8 table-container">
+                <div class="table-title">Interior</div>
+                <div class="overflow-x-auto">
+                    <table class="spec-table">
+                        <thead>
+                            <tr><th>Característica</th><th class="text-center">EX</th><th class="text-center">EX PACK</th><th class="text-center">SX</th><th class="text-center">SXL</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th>Asiento del conductor eléctrico de 6 posiciones</th><td></td><td></td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Asiento del conductor manual de 6 posiciones</th><td class="check-mark">●</td><td class="check-mark">●</td><td></td><td></td></tr>
+                            <tr><th>Asientos delanteros con ventilación</th><td></td><td></td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Asientos traseros con abatimiento 60:40</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th class="text-left">Consola central con descansabrazos / forrada en piel</th><td class="text-center"><span class="check-mark">●</span> / <span class="check-mark">●</span></td><td class="text-center"><span class="check-mark">●</span> / <span class="check-mark">●</span></td><td class="text-center"><span class="check-mark">●</span> / <span class="check-mark">●</span></td><td class="text-center"><span class="check-mark">●</span> / <span class="check-mark">●</span></td></tr>
+                            <tr><th>Consola superior con iluminación LED</th><td></td><td></td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Descansabrazos con portavasos (2a. fila)</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Espejo retrovisor con función día/noche</th><td class="check-mark">●</td><td class="check-mark">●</td><td></td><td></td></tr>
+                            <tr><th>Espejo retrovisor electrocrómico</th><td></td><td></td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Iluminación interior en LED</th><td></td><td></td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Luz ambiental</th><td></td><td></td><td></td><td class="check-mark">●</td></tr>
+                            <tr><th>Paletas de cambio al volante</th><td></td><td></td><td></td><td class="check-mark">●</td></tr>
+                            <tr><th>Pedales metálicos</th><td></td><td></td><td></td><td class="check-mark">●</td></tr>
+                            <tr><th>Vestiduras de asientos en piel artificial</th><td></td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Vestiduras de asientos en tela</th><td class="check-mark">●</td><td></td><td></td><td></td></tr>
+                            <tr><th>Vidrios eléctricos/ conductor con apertura de un solo toque</th><td class="check-mark">●</td><td></td><td></td><td></td></tr>
+                            <tr><th>Vidrios eléctricos / conductor con apertura y cierre de un solo toque</th><td></td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Volante con ajuste de altura y profundidad</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Volante forrado en piel</th><td></td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Seguridad Table -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden mb-8 table-container">
+                <div class="table-title">Seguridad</div>
+                <div class="overflow-x-auto">
+                    <table class="spec-table">
+                        <thead>
+                            <tr><th>Característica</th><th class="text-center">EX</th><th class="text-center">EX PACK</th><th class="text-center">SX</th><th class="text-center">SXL</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th>6 bolsas de aire (frontal, lateral y tipo cortina)</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Anclajes para silla de bebé (ISOFIX)°</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Asistencia de atención a la conducción (DAW)°</th><td></td><td></td><td></td><td class="check-mark">●</td></tr>
+                            <tr><th>Asistente de arranque en pendientes (HAC)°</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Asistente de evasión de colisión frontal con función de giro (FCA & FCA JX)°</th><td></td><td></td><td></td><td class="check-mark">●</td></tr>
+                            <tr><th>Asistente de luces de carretera (HBA)°</th><td></td><td></td><td></td><td class="check-mark">●</td></tr>
+                            <tr><th>Asistente de mantenimiento de carril (LKA)°</th><td></td><td></td><td></td><td class="check-mark">●</td></tr>
+                            <tr><th>Asistente de seguimiento de carril (LFA)°</th><td></td><td></td><td></td><td class="check-mark">●</td></tr>
+                            <tr><th>Cámara de visión trasera con guías dinámicas (RVM)°</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Control crucero</th><td></td><td class="check-mark">●</td><td class="check-mark">●</td><td></td></tr>
+                            <tr><th>Control electrónico de estabilidad (ESC)°</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Control de crucero inteligente con función Stop & Go (SCC)°</th><td></td><td></td><td></td><td class="check-mark">●</td></tr>
+                            <tr><th>Freno de estacionamiento electrónico (EPB)° con AutoHold</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Frenos de disco en las 4 ruedas</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Inmovilizador</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Limitador de velocidad manual (MSLA)°</th><td></td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Seguros para niños en puertas traseras</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Sensores de estacionamiento traseros (PDW RR)°</th><td></td><td></td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Sistema de frenos antibloqueo (ABS)°</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Sistema de monitoreo de presión de llantas (TPMS)°</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="5">°Por sus siglas en inglés. Para más información de los Sistemas Avanzados de Asistencia al Conductor (ADAS) consulta a tu Distribuidor Autorizado Kia. (1)</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Tecnología Table -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden mb-8 table-container">
+                <div class="table-title">Tecnología</div>
+                <div class="overflow-x-auto">
+                    <table class="spec-table">
+                        <thead>
+                            <tr><th>Característica</th><th class="text-center">EX</th><th class="text-center">EX PACK</th><th class="text-center">SX</th><th class="text-center">SXL</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th>Aire acondicionado automático de doble zona</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Cargador inalámbrico para smartphone ¹</th><td></td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Clúster de supervision de 4.2" (TFT-LCD)</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td></td></tr>
+                            <tr><th>Clúster digital de 10.25" (TFT-LCD)</th><td></td><td></td><td></td><td class="check-mark">●</td></tr>
+                            <tr><th>Conectividad avanzada MyKia+</th><td></td><td></td><td></td><td class="check-mark">●</td></tr>
+                            <tr><th>Conectividad con MyKia+</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td></td></tr>
+                            <tr><th>Conectividad inalámbrica Android Auto ™ ² y Apple CarPlay ™ ³</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Controles de audio y bluetooth® con reconocimiento de voz al volante</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Encendido remoto de motor</th><td></td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Llave inteligente con botón de encendido</th><td></td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Pantalla táctil multimedia de 10.25"</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Puerto de carga USB en primera fila</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Puerto de carga USB en consola central</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Sistema de audio con 6 bocinas integradas</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                            <tr><th>Sistema de selección de modos de manejo</th><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td><td class="check-mark">●</td></tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="5">¹Consulta modelos compatibles. ²Android Auto™ es una marca registrada de Google Inc. ³Apple CarPlay™ es una marca registrada de Apple Inc. registrada en EUA y otros países.</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+        
+        <!-- Section 3: Wheel Images -->
+        <section id="wheel-options">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">Diseño de Rines</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="wheel-crop-container">
+                        <img src="https://www.kia.com/content/dam/kwcms/mx/es/images/showroom/2024/Seltos-2024/precios-specs/16-New_img_seltos_wheel_slide2.png" alt="Rin de aluminio de 16 pulgadas">
+                    </div>
+                    <p class="text-center font-semibold p-4 bg-gray-50">Rines de aluminio de 16" EX</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="wheel-crop-container">
+                        <img src="https://www.kia.com/content/dam/kwcms/mx/es/images/showroom/2024/Seltos-2024/precios-specs/rin-size/17-New_img_seltos_wheel_slide2.png" alt="Rin de aluminio de 17 pulgadas">
+                    </div>
+                    <p class="text-center font-semibold p-4 bg-gray-50">Rines de aluminio de 17"</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="wheel-crop-container">
+                        <img src="https://www.kia.com/content/dam/kwcms/mx/es/images/showroom/2024/Seltos-2024/precios-specs/18-New_img_seltos_wheel_slide2.png" alt="Rin de aluminio de 17 pulgadas bitono">
+                    </div>
+                    <p class="text-center font-semibold p-4 bg-gray-50">Rines de aluminio de 17" bitono</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
+
